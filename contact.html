@@ -40,10 +40,13 @@
             </div>
           </div>
           <div class="formcard">
-            <!-- Form messages are collected by Netlify Forms, so the form works from any host. -->
-            <form name="contact" method="POST" action="https://nimble-horse-97464c.netlify.app/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
-              <input type="hidden" name="form-name" value="contact">
-              <p class="hp"><label>Leave this empty: <input name="bot-field"></label></p>
+            <!-- Messages are emailed to me by FormSubmit, so the form works on any host. -->
+            <form name="contact" method="POST" action="https://formsubmit.co/pvasconcelos13@icloud.com">
+              <input type="hidden" name="_subject" value="New message from my portfolio">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_next" value="thanks.html" id="next-url">
+              <p class="hp"><label>Leave this empty: <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
               <div><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
               <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
               <div><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>

@@ -20,3 +20,4 @@ if(t&&!reduce&&window.matchMedia&&matchMedia('(hover:hover)').matches){var st=t.
  function go(){var on=c.classList.toggle('punched');c.setAttribute('aria-pressed',on?'true':'false');p.textContent=on?'Punched':'Tap to punch'}
  c.addEventListener('click',go);c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
 })();
+(function(){var n=document.getElementById('next-url');if(n){n.value=new URL('thanks.html',location.href).href}})();

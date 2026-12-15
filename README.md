@@ -11,7 +11,7 @@ I'm a Portuguese student from Lisbon, studying Communication and Digital Media (
 | `index.html` | Home: intro, profile card, four parts of my life in Madrid, quote band |
 | `portfolio.html` | An interactive train from Madrid to Lisbon with six stops, from dusk to sunrise, plus the full story as plain text |
 | `blog.html` | Four short posts: my degree, moving to Madrid, Egypt with friends, football and weekend trips |
-| `contact.html` | Contact form (works on Netlify) |
+| `contact.html` | Contact form (messages are emailed to me through FormSubmit) |
 | `thanks.html` | Shown after the form is sent |
 | `404.html` | Not-found page |
 | `style.css` | All styles, with CSS variables |
@@ -39,4 +39,4 @@ Open `index.html` in a browser. Nothing else is needed.
 
 ## Deploy
 
-Drag this folder (or the zip) onto Netlify Drop. The contact form is picked up automatically. The same files also work on GitHub Pages (the form needs a form service there).
+The site is plain static files, so it runs on GitHub Pages (Settings, Pages, deploy from the main branch) or on Netlify Drop. The contact form sends through FormSubmit, so it works on both.
