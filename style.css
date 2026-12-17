@@ -144,3 +144,11 @@ textarea{min-height:150px;resize:vertical}
 @media(max-width:960px){.cards{grid-template-columns:repeat(2,1fr)}.posts{grid-template-columns:1fr 1fr}}
 @media(max-width:720px){.hero .wrap,.split,.feat{grid-template-columns:1fr}.stage3d{min-height:520px}.pass{width:100%}.pass-body{grid-template-columns:1fr}.pass-main{border-right:0;border-bottom:2px dashed var(--navy)}.pass-main:before,.pass-main:after{display:none}.pass-stub{grid-auto-flow:column;gap:16px;justify-content:start;padding:14px 20px}.pass-stub img{width:70px;height:88px}.pass-stub span{font-size:.55rem;letter-spacing:.12em;text-align:left}.c2{width:46%;right:0;bottom:-20px}.stamp{left:4px;bottom:50px;width:92px;height:92px}.cards,.posts{grid-template-columns:1fr}.cols{column-count:1}.section{padding:56px 0}.band{min-height:380px}.band .sun{width:90px;height:90px;right:8%}.feat img{height:260px}.feat > div{padding-right:0}.stop{grid-template-columns:1fr}.stop img{height:220px}.wrap{padding:0 18px}.card:before,.card:after{display:none}.feat:after{display:none}.post .kicker{padding-right:60px}.nav a{padding:8px 12px}}
 @media (prefers-reduced-motion:reduce){.ticker .track,.band .tr,.stamp{animation:none}.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* photo framing: keep faces in view when images are cropped */
+img[src$="museum.jpg"]{object-position:25% 16%}
+img[src$="pedro.jpg"]{object-position:55% 28%}
+img[src$="madrid-night.jpg"]{object-position:80% 35%}
+img[src$="river-night.jpg"]{object-position:50% 35%}
+img[src$="childhood.jpg"]{object-position:70% 45%}
+img[src$="madrid.jpg"]{object-position:50% 30%}
